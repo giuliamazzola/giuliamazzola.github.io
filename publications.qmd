@@ -6,7 +6,7 @@ bibliography: publications.bib
 
 ## Journal Articles
 
-- Mazzola, Giulia and Inglese, Guglielmo. 2026. "Causalness, frequency, diachrony and the causal–noncausal alternation in Italian and Spanish". *Corpus Linguistics and Linguistic Theory*. https://doi.org/10.1515/cllt-2025-0038
+- Mazzola, Giulia and Inglese, Guglielmo. 2026. "Causalness, frequency, diachrony and the causal–noncausal alternation in Italian and Spanish". *Corpus Linguistics and Linguistic Theory*. <https://doi.org/10.1515/cllt-2025-0038>.
                     
 -   Mazzola, Giulia, Malte Rosemeyer, and Bert Cornillie. 2022. “Syntactic Alternations and Socio-Stylistic Constraints: The Case of Asyndetic Complementation in the History of Spanish.” *Journal of Historical Sociolinguistics* 8 (2): 197–235. <https://doi.org/10.1515/jhsl-2021-0026>.
 
@@ -14,15 +14,15 @@ bibliography: publications.bib
 
 ## Edited Volumes
 
-- Inglese, Guglielmo, Eugenio Goria and Giulia Mazzola (eds.). 2026. *Diachronic and Typological Perspectives on Anticausativization*. Series: *Typological Studies in Language*. Amsterdam: John Benjamins.
+- Inglese, Guglielmo, Giulia Mazzola and Eugenio Goria (eds.). 2026. *Diachronic and Typological Perspectives on Anticausativization*. Series: *Typological Studies in Language*. Amsterdam: John Benjamins. <https://doi.org/10.1075/tsl.138>. 
 
 -   Cornillie, Bert, Giulia Mazzola, and Miriam Thegel (eds.). 2023. *La Tradicionalidad Discursiva y La Lingüística de Corpus. Conceptos y Aplicaciones*. Madrid/Frankfurt a.M.: Iberoamericana Vervuert.
 
 ## Book Chapters
 
-- Inglese, Guglielmo, Giulia Mazzola, Eugenio Goria. 2026. "What is an anticausative marker and where do anticausative markers come from?". In Inglese, Guglielmo, Eugenio Goria and Giulia Mazzola (eds.), *Diachronic and Typological Perspectives on Anticausativization* (series *Typological Studies in Language)*, 1-24. Amsterdam: John Benjamins. <https://doi.org/10.1075/tsl.138.01ing> 
+- Inglese, Guglielmo, Giulia Mazzola, Eugenio Goria. 2026. "What is an anticausative marker and where do anticausative markers come from?". In Inglese, Guglielmo, Giulia Mazzola and Eugenio Goria (eds.), *Diachronic and Typological Perspectives on Anticausativization* (series *Typological Studies in Language*), 1-24. Amsterdam: John Benjamins. <https://doi.org/10.1075/tsl.138.01ing> 
 
--   Inglese, Guglielmo, Giulia Mazzola, Eugenio Goria, Lorenzo Ferrarotti and Bert Cornillie. (2026) "Anticausativization and lability in Romance: A contrastive historical study of Italian and Spanish". In Inglese, Guglielmo, Eugenio Goria and Giulia Mazzola (eds.), *Diachronic and Typological Perspectives on Anticausativization* (series *Typological Studies in Language)*, 286-331. Amsterdam: John Benjamins. <https://doi.org/10.1075/tsl.138.10ing>
+-   Inglese, Guglielmo, Giulia Mazzola, Eugenio Goria, Lorenzo Ferrarotti and Bert Cornillie. (2026) "Anticausativization and lability in Romance: A contrastive historical study of Italian and Spanish". In Inglese, Guglielmo, Giulia Mazzola and Eugenio Goria (eds.), *Diachronic and Typological Perspectives on Anticausativization* (series *Typological Studies in Language*), 286-331. Amsterdam: John Benjamins. <https://doi.org/10.1075/tsl.138.10ing>
 
 -   Mazzola, Giulia, Stefano De Pascale, and Malte Rosemeyer. 2023. “Nuevas Herramientas En La Lingüística Diacrónica: Tradiciones Discursivas y Lingüística Computacional.” In Cornillie, Bert, Giulia Mazzola and Miriam Thegel (eds.), *La Tradicionalidad Discursiva y La Lingüística de Corpus. Conceptos y Aplicaciones*, 89–118. Madrid/Frankfurt a.M.: Iberoamericana Vervuert.
 
@@ -36,7 +36,11 @@ bibliography: publications.bib
 
 ## Accepted
 
--  Mazzola, Giulia, Stefano De Pascale, Malte Rosemeyer. "Document-based Vector Space Models predict diffusion in language change better than genre classifications". *Corpus linguistics and linguistic theory*.
+-  Mazzola, Giulia, Stefano De Pascale, Malte Rosemeyer. "Modeling diachronic diffusion across communicative settings. A vector-space approach to historical text classification in French and Spanish". *Corpus Linguistics and Linguistic Theory*.
+
+## Under review
+
+- Mazzola, Giulia, Michelle Sheehan, Clémentine Raffy and Liam Garside. "Complementation with Romance Perception Verbs: Processing vs. Semantics". *Language*.
 
 ## In preparation
 
@@ -48,15 +52,20 @@ Mazzola, Giulia. "Processing constraints in competition: a case study of syndeti
 
 # Invited Lectures
 
--   Sheehan, M., Mazzola, G. (2024). How autonomous is syntax? A micro-syntactic perspective. Invited talk given at the *Meaning and Grammar Research Group*, Edinburgh University, Edinburgh.
+-  Sheehan, M. (2026). The Promiscuous Predicate Condition: evidence from Romance perception verbs (joint work with Giulia Mazzola, Clémentine Raffy & Liam Garside). Invited talk at *SyntaxLab*, University of Cambridge, 9 June 2026.
 
--   Mazzola, G., Sheehan, M. (2024). Causation and perception: how similar are they? Invited talk at *Philosophy of Linguistics Workshop*, Durham University, Durham.
+-   Mazzola, G. (2026). Does semantics motivate syntactic micro-variation? 
+Empirical evidence from causative embedding in Southern Calabrese (Italo-Romance). Invited talk at the *Meaning and Grammar Research Group*, Edinburgh University, Edinburgh, 28 April 2026.
 
--   Inglese, G., Mazzola, G. (2024). "Anticausatives in Italian and Spanish across time: a corpus-based perspective". Invited by Humboldt-Universität zu Berlin, *Colloquium Romanistische Linguistik*, Berlin.
+-   Sheehan, M., Mazzola, G. (2024). How autonomous is syntax? A micro-syntactic perspective. Invited talk given at the *Meaning and Grammar Research Group*, Edinburgh University, Edinburgh, 5 November 2024.
 
--   Mazzola, G. (2023). "La complementación asindética en español". Invited by University of Helsinki, Helsinki.
+-   Mazzola, G., Sheehan, M. (2024). Causation and perception: how similar are they? Invited talk at *Philosophy of Linguistics Workshop*, Durham University, Durham, 22 October 2024.
 
--   Mazzola, G. (2022). "Approcci descrittivi e probabilistici alla linguistica dei corpora. Esempi applicati alla complementazione in spagnolo". Invited by Università di Torino, Torino.
+-   Inglese, G., Mazzola, G. (2024). "Anticausatives in Italian and Spanish across time: a corpus-based perspective". Invited by Humboldt-Universität zu Berlin, *Colloquium Romanistische Linguistik*, Berlin, 8 February 2024.
+
+-   Mazzola, G. (2023). "La complementación asindética en español". Invited by University of Helsinki, Helsinki, 21 March 2023.
+
+-   Mazzola, G. (2022). "Approcci descrittivi e probabilistici alla linguistica dei corpora. Esempi applicati alla complementazione in spagnolo". Invited by Università di Torino, Torino, November 2022.
 
 -   Mazzola, G. (2022). "La Complementación asindética en Español: un estudio diacrónico". Invited by Freie Universität Berlin, Berlin.
 
@@ -64,64 +73,84 @@ Mazzola, Giulia. "Processing constraints in competition: a case study of syndeti
 
 # Conference Talks
 
+## 2026
+
+- Sheehan, M., Mazzola, G., Raffy, C. and Garside, L. On the relationship between s- and c-selection: evidence from Romance verbs of perception. Presented at CGG 35 (*Colloquium on Generative Grammar*, 27-29 May 2026), Universitat de Barcelona, Barcelona.
+
+- Sheehan, M., Mazzola, G., Raffy, C. and Garside, L. On the relationship between s- and c-selection: evidence from Romance verbs of perception. Presented at SalCoS (*Salzburg Comparative Syntax Workshop*, 21-23 May 2026), University of Salzburg, Salzburg.
+
+- Sheehan, M., Mazzola, G., Raffy, C. and Garside, L. On the relationship between s- and c-selection: evidence from Romance verbs of perception. Poster presentation at GLOW 48 (*Generative Linguistics in the Old World*, 21-23 April 2026), University of Siena, Siena. 
+
+- Mazzola, G, and Inglese, G. Typological predictions in diachrony: frequency effects on the anticausative alternation of Italian and Spanish. Presented at *International Workshop on Romance SE/SI Constructions* (22-23 January 2026.), Universitat de Barcelona, Barcelona. 
+
 ## 2025
+
+- Mazzola, G. 2025. "*Non è nostru dd’infinitu!*": infinitival vs. Mi-clauses in Southern Calabrese. Presented at MUMOVA 2025 (*Multidisciplinary Approaches to Morphosyntactic Variation*, 11-12 December 2025), KU Leuven, Leuven.
+
+- Sheehan, M., Mazzola, G., Raffy, C. and Garside, L. Minimally Required Domains: evidence from perception verbs. Presented at the *Going Romance 39* (3-5 December 2025), Ca' Foscari University, Venice.
+
+- Mazzola, G., Sheehan, M., Raffy, C. and Garside, L. The syntax and semantics of visual and auditory perception in Romance languages, RoLinC (*Romance Linguistics Circle*, 14 October 2025), online.
+
+- Mazzola, G., Sheehan, M., Raffy, C. and Garside, L. The syntax of visual and auditory perception along the Binding Hierarchy: an exploratory comparative corpus study of Romance languages. Presented at LSRL (*Linguistic Symposium on Romance Languages*, 10-12 September 2025), Pontificia Universidad Católica Madre y Maestra, Santo Domingo . 
+
+- Mazzola, G., Sheehan, M., Raffy, C., Garside, L. The syntax of perception along the Binding Hierarchy: an exploratory comparative corpus study of Romance languages. Presented at SLE 58 (*58^th^ Annual Meeting of the Societas Linguistica Europaea*, 26-29 August 2025), Université Bordeaux Montaigne in Bordeaux. 
 
 ## 2024
 
--   Mazzola, G. Processing constraints in competition: a case study of syndetic and asyndetic complements in Spanish. Presented at *Annual meeting of the Linguistics Association of Great Britain and Northern Ireland* (LAGB 2024, 27-30 August 2024), Newcastle University.
+-   Mazzola, G. Processing constraints in competition: a case study of syndetic and asyndetic complements in Spanish. Presented at LAGB 2024 (*Annual meeting of the Linguistics Association of Great Britain and Northern Ireland*, 27-30 August 2024), Newcastle University, Newcastle upon Tyne.
 
 -   Mazzola, G. La complementación asindética en el español (pre)clásico: ¿una influencia oriental?. Presented at the *VIII Congreso Internacional de la Red CHARTA* (19-21 June 2024), Universitat de les Illes Balears.
 
 ## 2023
 
--   Inglese, G., Ferrarotti, L., Goria, E., Mazzola, G., Cornillie, B. "How do anticausatives spread: a contrastive historical study of Italian and Spanish". Presented at the workshop *Diachronic and Typological Perspectives on Anticausativization*, Università di Torino, Turin.
+-   Inglese, G., Ferrarotti, L., Goria, E., Mazzola, G., Cornillie, B. "How do anticausatives spread: a contrastive historical study of Italian and Spanish". Presented at the workshop *Diachronic and Typological Perspectives on Anticausativization* ( 9–10 November 2023), Università di Torino, Turin.
 
--   Inglese, G., Mazzola, G., Ferrarotti, L., Goria, E., Cornillie, B. "The anticausative alternation in Italian and Spanish: a historical corpus-based perspective". Presented at the *International conference on Historical Linguistics* (ICHL26), Heidelberg.
+-   Inglese, G., Mazzola, G., Ferrarotti, L., Goria, E., Cornillie, B. "The anticausative alternation in Italian and Spanish: a historical corpus-based perspective". Presented at ICHL26 (26^th^ *International conference on Historical Linguistics*, 4-8 September 2023), Heidelberg University, Heidelberg.
 
--   Rosemeyer, M., Mazzola, G., and De Pascale, S. “A computational approach to detect discourse traditions and register differences: a case study on historical French”. 26^th^ *International Conference on Historical Linguistics* (ICHL26), Heidelberg.
+-   Rosemeyer, M., Mazzola, G., and De Pascale, S. “A computational approach to detect discourse traditions and register differences: a case study on historical French”. Presented at the ICHL26 (26^th^ *International conference on Historical Linguistics*, 4-8 September 2023), Heidelberg University, Heidelberg.
 
--   Inglese, G., Ferrarotti, L., Goria, E., Mazzola, G., and Cornillie, B. “The anticausative alternation in Italian and Spanish: a historical corpus-based perspective”. Presented 56^th^ *Annual Meeting of the Societas Linguistica Europaea*, National and Kapodistrian University of Athens,Athens.
+-   Inglese, G., Ferrarotti, L., Goria, E., Mazzola, G., and Cornillie, B. “The anticausative alternation in Italian and Spanish: a historical corpus-based perspective”. Presented at SLE 56 (*56^th^ Annual Meeting of the Societas Linguistica Europaea*, 29 August – 1 September 2023), National and Kapodistrian University of Athens,Athens.
 
--   Mazzola, G. “Processing factors in contrast: a case study of syndetic and asyndetic complements in Spanish”. Presented 56^th^ *Annual Meeting of the Societas Linguistica Europaea*, National and Kapodistrian University of Athens, Athens.
+-   Mazzola, G. “Processing factors in contrast: a case study of syndetic and asyndetic complements in Spanish”. Presented at SLE 56 (*56^th^ Annual Meeting of the Societas Linguistica Europaea*, 29 August–1 September 2023), National and Kapodistrian University of Athens, Athens.
 
--   Mazzola, G., De Pascale, S., Rosemeyer, M. "A Computational Approach to Detect Discourse Traditions and Register Differences. A Case Study on Historical French". Presented at the *12th Historical Sociolinguistics Network conference*, Vrije Universiteit Brussel, Brussels.
+-   Mazzola, G., De Pascale, S., Rosemeyer, M. "A Computational Approach to Detect Discourse Traditions and Register Differences. A Case Study on Historical French". Presented at HiSoN 12 (*12^th^ Historical Sociolinguistics Network conference*, 31 May–2 June 2023), Vrije Universiteit Brussel, Brussels.
 
 ## 2022
 
--   Cornillie, B., Mazzola, G. “Un análisis de la pasiva en el español (pre)clásico en CODEA+2015”. Presented at *VI CoDiLi*, Università Ca’ Foscari, Venezia.
+-   Cornillie, B., Mazzola, G. “Un análisis de la pasiva en el español (pre)clásico en CODEA+2015”. Presented at VI CoDiLi (*VI Congreso Internacional de Corpus Diacrónicos en Lenguas Iberorrománicas*, 4–6 October 2022), Università Ca’ Foscari, Venice.
 
--   De Pascale, S., Mazzola, G., Rosemeyer, M. “Vector Space Models for Historical Sociolinguistics: bottom-up classification of Discourse Traditions”. Presented at the *11th Historical Sociolinguistics Network Conference 2022,* Universidad de Murcia, Murcia.
+-   De Pascale, S., Mazzola, G., Rosemeyer, M. “Vector Space Models for Historical Sociolinguistics: bottom-up classification of Discourse Traditions”. Presented at HiSoN 11 (*11^th^ Historical Sociolinguistics Network Conference*, 1–3 June 2022), Universidad de Murcia, Murcia.
 
--   Mazzola, G. “Las sustantivas asindéticas en la historia del español”. Presented at *XII Congreso Internacional de Historia de la Lengua Española.* Universidad León, León.
+-   Mazzola, G. “Las sustantivas asindéticas en la historia del español”. Presented at XII CIHLE (*XII Congreso Internacional de Historia de la Lengua Española*, 16–19 May 2022), Universidad León, León.
 
 ## 2021
 
--   Mazzola, G. “Syntactic alternations and audience design: The case of asyndetic complementation in the history of Spanish (15th-18th century)”. Presented at the *New ways of analyzing variation 49* (NWAV49), online.
+-   Mazzola, G. “Syntactic alternations and audience design: The case of asyndetic complementation in the history of Spanish (15th-18th century)”. Presented at NWAV49 (*New ways of analyzing variation 49*, 19–24 October 2021), online.
 
--   Mazzola, G. "From Distance to Immediacy? Asyndetic complements in Classical and Present-day Spanish". 54^th^ *Annual Meeting of the Societas Linguistica Europaea,* online.
+-   Mazzola, G. "From Distance to Immediacy? Asyndetic complements in Classical and Present-day Spanish". Presented at SLE 54 (54^th^ *Annual Meeting of the Societas Linguistica Europaea*, 30 August – 3 September 2021) online.
 
--   Mazzola, G. “From distance to immediacy? Asyndetic complementation in Classical and Present-day Spanish”. Presented at the *17^th^ International Pragmatics Association Conference*, hosted by Zurich University of Applied Sciences (ZHAW), online.
+-   Mazzola, G. “From distance to immediacy? Asyndetic complementation in Classical and Present-day Spanish”. Presented at IPRA 17 (*17^th^ International Pragmatics Association Conference*, 27 June – 2 July 2021), hosted by Zurich University of Applied Sciences (ZHAW), online.
 
--   Mazzola, G., De Pascale, S. “Nuevas herramientas en la lingüística diacrónica: tradiciones discursivas y lingüística computacional”. Presented at the workshop *Las Tradiciones Discursivas en tiempos de lingüística cuantitativa: ¿corrección epistemológica o deconstrucción metodológica?*, hosted by KU Leuven, online.
+-   Mazzola, G., De Pascale, S. “Nuevas herramientas en la lingüística diacrónica: tradiciones discursivas y lingüística computacional”. Presented at the workshop *Las Tradiciones Discursivas en tiempos de lingüística cuantitativa: ¿corrección epistemológica o deconstrucción metodológica?* (4–5 February 2021), hosted by KU Leuven, online.
 
--   Cornillie, B., Mazzola, G., Thegel, M. "Las Tradiciones Discursivas en tiempos de lingüística cuantitativa: ¿corrección epistemológica? ¿deconstrucción metodológica?". Presented at the workshop *Las Tradiciones Discursivas en tiempos de lingüística cuantitativa: ¿corrección epistemológica o deconstrucción metodológica?,* hosted by KU Leuven, online.
+-   Cornillie, B., Mazzola, G., Thegel, M. "Las Tradiciones Discursivas en tiempos de lingüística cuantitativa: ¿corrección epistemológica? ¿deconstrucción metodológica?". Presented at the workshop *Las Tradiciones Discursivas en tiempos de lingüística cuantitativa: ¿corrección epistemológica o deconstrucción metodológica?* (4–5 February 2021), hosted by KU Leuven, online.
 
 ## 2020
 
--   Mazzola, G., Cornillie, B., Rosemeyer, M. “Asyndetic complementation and referential integration in Spanish: a diachronic probabilistic grammar account”. Presented at the *Taaldag 2020* (organized by the Linguistic Society of Belgium), online. Winner of the best presentation award.
+-   Mazzola, G., Cornillie, B., Rosemeyer, M. “Asyndetic complementation and referential integration in Spanish: a diachronic probabilistic grammar account”. Presented at the *Taaldag 2020* (Linguistic Society of Belgium, 16 October 2020), online. Winner of the best presentation award.
 
--   Mazzola, G., Cornillie, B., Rosemeyer, M., De Pascale, S. “Socio-stylistic aspects of syntactic variation: the case of Spanish asyndetic complementation (15^th^-18^th^ c.)”. Presented at the *53^rd^ Annual Meeting of the Societas Linguistica Europaea (SLE)*, online.
+-   Mazzola, G., Cornillie, B., Rosemeyer, M., De Pascale, S. “Socio-stylistic aspects of syntactic variation: the case of Spanish asyndetic complementation (15^th^-18^th^ c.)”. Presented at SLE 53 (*53^rd^ Annual Meeting of the Societas Linguistica Europaea*, 26 August – 1 September 2020), online.
 
--   Mazzola, G., Cornillie, B., Rosemeyer, M. (2020). "La complementación asindética entre el S XV y el S XVIII: Variación socioestilística". Presented at the *Jornada digital de sintaxis española – Digital Workshop on Spanish Syntax*, hosted by Heinrich-Heine-Universität Düsseldorf, online.
+-   Mazzola, G., Cornillie, B., Rosemeyer, M. (2020). "La complementación asindética entre el S XV y el S XVIII: Variación socioestilística". Presented at the *Jornada digital de sintaxis española – Digital Workshop on Spanish Syntax* (3–4 June 2020), hosted by Heinrich-Heine-Universität Düsseldorf, online.
 
 ## 2019
 
--   Mazzola, G., Rosemeyer, M., Cornillie, B. “La complementación asindética entre el S XV y el S XVIII: Variación socio-estilística”. Presented at the *CoDiLi V*, Université libre de Bruxelles, Brussels.
+-   Mazzola, G., Rosemeyer, M., Cornillie, B. “La complementación asindética entre el S XV y el S XVIII: Variación socio-estilística”. Presented at CoDiLi V (*V Congreso Internacional de Corpus Diacrónicos en Lenguas Iberorrománicas*, 12–14 December 2019), Université libre de Bruxelles, Brussels.
 
--   Mazzola, G., Rosemeyer, M., Cornillie, B. “The role of coreferentiality in Spanish *que*-omission between the 15th and the 18th century”. Presented at the *52^nd^ annual meeting of the Societas Linguistica Europaea (SLE)*, Universität Leipzig, Leipzig.
+-   Mazzola, G., Rosemeyer, M., Cornillie, B. “The role of coreferentiality in Spanish *que*-omission between the 15th and the 18th century”. Presented at SLE 52 (*52^nd^ Annual Meeting of the Societas Linguistica Europaea*, 21–24 August 2019), Universität Leipzig, Leipzig.
 
--   Mazzola, G., Cornillie, B., Rosemeyer, M. "La omisión de que (1400 -1799): Variación estilística y morfosintáctica". Presented at the workshop *La oración compleja y las tradiciones discursivas*, KU Leuven, Leuven.
+-   Mazzola, G., Cornillie, B., Rosemeyer, M. "La omisión de que (1400 -1799): Variación estilística y morfosintáctica". Presented at the workshop *La oración compleja y las tradiciones discursivas* (June 2019), KU Leuven, Leuven.
 
--   Mazzola, G., Cornillie, B., Rosemeyer, M. "Geographic and Stylistic variation of Spanish que-omission". Presented at the *Taaldag 2019 (Linguistic Society of Belgium)*, KU Leuven, Brussels.
+-   Mazzola, G., Cornillie, B., Rosemeyer, M. "Geographic and Stylistic variation of Spanish que-omission". Presented at the *Taaldag 2019* (Linguistic Society of Belgium, June 2019), KU Leuven, Brussels.
 
--   Mazzola, G. (2019). "Acerca de la elisión de que en la historia del español". Presented at the *III Encuentro de Lingüística Hispánica en Bélgica*, KU Leuven, Leuven.
+-   Mazzola, G. (2019). "Acerca de la elisión de que en la historia del español". Presented at the *III Encuentro de Lingüística Hispánica en Bélgica* (February 2019), KU Leuven, Leuven.
